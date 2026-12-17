@@ -14,7 +14,7 @@ def thresholded_transform(threshold: float):
 
 
 class IoUMetric(metrics.Metric):
-    def __init__(self, output_transform, device=None):
+    def __init__(self, output_transform, device='cpu'):
         super().__init__(output_transform=output_transform, device=device)
 
     def reset(self):
