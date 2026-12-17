@@ -85,7 +85,7 @@ if __name__ == '__main__':
             'IoU@0.3': IoUMetric(thresholded_transform(threshold=0.3)),
             'IoU@0.5': IoUMetric(thresholded_transform(threshold=0.5)),
         },
-        device='cuda',
+        device=device,
         non_blocking=True,
         output_transform=lambda x, y, y_pred: (torch.sigmoid(y_pred['out']), y),
     )
